@@ -3,7 +3,6 @@
 ## Overview
 * Represents game logic behaviour
 * Any class wishing to have a "game loop" should implement
-* Auto registers with all updates being managed by Scene
 
 ## Usage
 1. Implement Updatable
